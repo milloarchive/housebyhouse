@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하우스바이하우스 | HOUSE BY HOUSE</title>
+<meta name="description" content="하우스바이하우스(HOUSE BY HOUSE)는 밀로 아카이브, 밀로 우먼, 에토아를 전개하는 패션 하우스입니다. 회사 정보, 브랜드, 매장, 채용 안내.">
+<link rel="canonical" href="https://housebyhouse.company/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HOUSE BY HOUSE">
+<meta property="og:title" content="하우스바이하우스 | HOUSE BY HOUSE">
+<meta property="og:description" content="밀로 아카이브, 밀로 우먼, 에토아를 전개하는 패션 하우스">
+<meta property="og:url" content="https://housebyhouse.company/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"HOUSE BY HOUSE","alternateName":["하우스바이하우스","housebyhouse"],"legalName":"(주)하우스바이하우스","url":"https://housebyhouse.company/","address":{"@type":"PostalAddress","streetAddress":"동호로 88","addressLocality":"성동구","addressRegion":"서울특별시","postalCode":"04725","addressCountry":"KR"},"brand":[{"@type":"Brand","name":"milloarchive","url":"https://milloarchive.com"},{"@type":"Brand","name":"MILLO WOMEN","url":"https://www.millowomen.com"},{"@type":"Brand","name":"aetoa","url":"https://www.aetoa.com"},{"@type":"Brand","name":"posttext","url":"http://posttextseoul.com"}]}
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard-jp@1.3.9/dist/web/static/pretendard-jp-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;--ink:#111;--sub:#6b6b6b;--line:#d9d9d9;--pad:24px}
+*{box-sizing:border-box;min-width:0;font-family:Pretendard,"Pretendard JP","Apple SD Gothic Neo","Malgun Gothic","PingFang SC","Microsoft YaHei",sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:57px}
+body{margin:0;background:#fff;color:var(--ink);font-size:15px;line-height:1.7;word-break:keep-all;overflow-x:clip}
+html[lang=ja] body,html[lang=zh] body{word-break:normal;line-break:strict}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+p,h1,h2,h3,dl,dd{margin:0;padding:0}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--ink);display:flex;align-items:stretch}
+.logo{display:flex;align-items:center;padding:0 var(--pad);border-right:1px solid var(--ink);font-size:15px;font-weight:800;white-space:nowrap}
+#nav{display:flex;flex:1}
+#nav a{display:flex;align-items:center;min-height:56px;padding:0 20px;font-size:14px;font-weight:600;border-right:1px solid var(--line)}
+#nav a:hover{background:#f4f4f4}
+#nav a.on{background:var(--ink);color:#fff}
+.lang{display:flex;align-items:center;padding:0 14px}
+.lang button{font-size:13px;color:var(--sub);background:none;border:0;padding:0 8px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:800}
+
+.hero{min-height:calc(100svh - 57px);display:flex;flex-direction:column;justify-content:flex-end;padding:72px var(--pad) 40px}
+.hero h1{font-size:clamp(30px,5.3vw,84px);font-weight:700;line-height:1.24;letter-spacing:-.035em;max-width:17em;text-wrap:balance}
+html[lang=en] .hero h1{line-height:1.1}
+html[lang=ja] .hero h1,html[lang=zh] .hero h1{letter-spacing:-.02em;font-size:clamp(28px,4.5vw,72px)}
+
+section.s{border-top:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px;padding:24px var(--pad) 104px}
+.s h2{font-size:15px;font-weight:800}
+.lead{font-size:clamp(18px,1.75vw,25px);line-height:1.65;letter-spacing:-.015em;max-width:31em}
+.lead p+p{margin-top:.9em}
+.facts{margin-top:64px;border-top:1px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--sub)}
+.facts dd{font-weight:500;font-variant-numeric:tabular-nums}
+
+#brands{display:block;padding-bottom:0}
+.b{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:24px;align-items:start;padding:26px var(--pad) 34px;margin:0 calc(var(--pad)*-1);border-top:1px solid var(--line)}
+#brands h2+.b{border-top:0;margin-top:22px}
+.b h3{font-size:clamp(36px,6.4vw,104px);font-weight:700;line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.b b{display:block;font-weight:700;margin-bottom:6px}
+.b p{max-width:32em;color:#333}
+.lk{display:grid;justify-items:end;gap:2px;white-space:nowrap;min-width:150px}
+.lk a{border-bottom:1px solid #aaa}
+.lk a:hover,.t a:hover,.big a:hover{border-color:var(--ink)}
+
+.t{margin-top:-18px}
+.t>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:24px;padding:18px 0 20px;border-bottom:1px solid var(--line)}
+.t h3{font-size:19px;font-weight:700;letter-spacing:-.02em;line-height:1.45}
+.t small{display:block;font-size:14px;color:var(--sub)}
+.t .go a{border-bottom:1px solid #aaa;margin-left:14px}
+.big{display:grid;gap:36px}
+.big>div:not(.lead) p{color:var(--sub);margin-bottom:2px}
+.big a{font-size:clamp(20px,2.7vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1.35;border-bottom:1px solid #aaa;overflow-wrap:anywhere}
+
+footer{border-top:1px solid var(--ink);padding:16px var(--pad) 22px;font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px}
+
+@media(max-width:900px){
+:root{--pad:16px}
+html{scroll-padding-top:98px}
+header{flex-wrap:wrap}
+.logo{flex:1;border-right:0;min-height:52px}
+.lang{padding:0 8px}
+#nav{order:3;flex:0 0 100%;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#nav a{justify-content:center;min-height:44px;padding:0;font-size:13px}
+#nav a:last-child{border-right:0}
+.hero{min-height:calc(100svh - 98px);padding:48px var(--pad) 28px}
+section.s{grid-template-columns:1fr;gap:20px;padding-bottom:64px}
+.facts{margin-top:40px}
+.b{grid-template-columns:1fr;gap:16px;padding-top:22px}
+.lk{justify-items:start}
+}
+@media(max-width:600px){
+.facts div{grid-template-columns:104px minmax(0,1fr);gap:12px}
+.t>div{grid-template-columns:1fr;gap:6px}
+.t .go a{margin:0 14px 0 0}
+.lang button{padding:0 7px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">HOUSE BY HOUSE</a>
+  <nav id="nav" aria-label="Menu"><a href="#company">Company</a><a href="#brands">Brands</a><a href="#stores">Stores</a><a href="#recruit">Recruit</a></nav>
+  <div class="lang" id="lang" role="group" aria-label="Language"><button data-l="ko">KR</button><button data-l="ja">JP</button><button data-l="zh">CN</button><button data-l="en">EN</button></div>
+</header>
+<main id="top">
+<div class="hero"><h1 data-i="hero">하우스바이하우스는 밀로&nbsp;아카이브, 밀로&nbsp;우먼, 에토아를 전개하는 패션 하우스입니다.</h1></div>
+
+<section class="s" id="company"><h2>Company</h2><div>
+  <div class="lead"><p data-i="c1">로컬 도메스틱 브랜드에서 오랜 기간 쌓아온 경험과 노하우를 바탕으로 2020년 밀로&nbsp;아카이브와 밀로&nbsp;우먼을 시작했습니다.</p><p data-i="c2">새로운 우먼 브랜드 에토아로 영역을 넓혔고, 카페 브랜드 포스트텍스트와 함께 일상 속에 스며드는 F&amp;B로 걸음을 이어 갑니다.</p></div>
+  <dl class="facts">
+    <div><dt data-i="f1">회사명</dt><dd data-i="v1">(주)하우스바이하우스<br>HOUSEBYHOUSE CO.,LTD</dd></div>
+    <div><dt data-i="f2">대표</dt><dd data-i="v2">박준재</dd></div>
+    <div><dt data-i="f3">브랜드 시작</dt><dd data-i="v3">2020년</dd></div>
+    <div><dt data-i="f4">사업 분야</dt><dd data-i="v4">패션 브랜드 기획·운영, 직영 매장, 국내외 도매, 카페</dd></div>
+    <div><dt data-i="f5">사업자등록번호</dt><dd>610-88-02803</dd></div>
+    <div><dt data-i="f6">본사</dt><dd data-i="v6">04725 서울 성동구 동호로 88</dd></div>
+    <div><dt data-i="f7">일본 법인</dt><dd data-i="v7">HOUSE BY HOUSE JAPAN<br>도쿄도 시부야구 진난 1-12-14 시부야 미야타 빌딩</dd></div>
+  </dl></div></section>
+
+<section class="s" id="brands"><h2>Brands</h2>
+  <article class="b"><h3>milloarchive</h3><div><b data-i="b1t">남성복</b><p data-i="b1">2020년 서울에서 시작한 남성복 디자이너 브랜드입니다. 일상성과 실용성에 트렌드를 더해 일상복의 대안을 제시하며, 다양한 카테고리로 확장하고 있습니다.</p></div><div class="lk"><a href="https://milloarchive.com" target="_blank" rel="noopener">milloarchive.com</a><a href="https://milloarchive.store" target="_blank" rel="noopener">milloarchive.store</a><a href="https://www.instagram.com/milloarchive/" target="_blank" rel="noopener">@milloarchive</a></div></article>
+  <article class="b"><h3>MILLO WOMEN</h3><div><b data-i="b2t">여성복</b><p data-i="b2">구조적인 실루엣의 완성도 높은 의복을 감각적인 무드로 재해석해 매 시즌 새로운 관점으로 소개합니다.</p></div><div class="lk"><a href="https://www.millowomen.com" target="_blank" rel="noopener">millowomen.com</a><a href="https://www.instagram.com/millowomen/" target="_blank" rel="noopener">@millowomen</a></div></article>
+  <article class="b"><h3>aetoa</h3><div><b data-i="b3t">여성복</b><p data-i="b3">‘an equal time of arrival’, 동일한 도착 시간을 뜻하는 이름처럼 시간이 흘러도 변함없이 입을 수 있는 일상복을 제안합니다.</p></div><div class="lk"><a href="https://www.aetoa.com" target="_blank" rel="noopener">aetoa.com</a><a href="https://www.instagram.com/aetoa.co/" target="_blank" rel="noopener">@aetoa.co</a></div></article>
+  <article class="b"><h3>posttext</h3><div><b data-i="b4t">카페</b><p data-i="b4">‘쓰고, 붙인다’는 뜻의 카페입니다. 일상 어디서든 쉽게 찾고 편하게 머무를 수 있는 공간을 만듭니다.</p></div><div class="lk"><a href="http://posttextseoul.com" target="_blank" rel="noopener">posttextseoul.com</a><a href="https://www.instagram.com/posttext.seoul/" target="_blank" rel="noopener">@posttext.seoul</a></div></article>
+</section>
+
+<section class="s" id="stores"><h2>Stores</h2><div class="t">
+  <div><h3 data-i="s1">성수 플래그십 스토어</h3><div><span data-i="a1">서울 성동구 연무장11길 15, 1층</span><small>milloarchive, MILLO WOMEN</small></div><span class="go"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%97%B0%EB%AC%B4%EC%9E%A511%EA%B8%B8%2015" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_house/" target="_blank" rel="noopener">Instagram</a></span></div>
+  <div><h3 data-i="s2">수원 스타필드 스토어</h3><div><span data-i="a2">경기 수원시 스타필드 수원</span></div><span class="go"><a href="https://map.naver.com/p/search/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EC%88%98%EC%9B%90" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_suwon/" target="_blank" rel="noopener">Instagram</a></span></div>
+  <div><h3 data-i="s3">하우스바이하우스 안국</h3><div><span data-i="a3">서울 종로구 윤보선길 48</span><small>1F milloarchive<br>2F MILLO WOMEN<br>3F aetoa<br>4F posttext</small></div><span class="go"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A4%EB%B3%B4%EC%84%A0%EA%B8%B8%2048" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_chapter/" target="_blank" rel="noopener">Instagram</a></span></div>
+</div></section>
+
+<section class="s" id="recruit"><h2>Recruit</h2><div class="big"><div class="lead"><p data-i="r1">혼자 일하는 회사가 아닌, 함께 일하고 함께 성장하는 회사를 만들고 있습니다.</p></div><div><p data-i="r2">진행 중인 채용 공고</p><a href="https://recruit.milloarchive.com" target="_blank" rel="noopener">recruit.milloarchive.com</a></div></div></section>
+</main>
+<footer><span data-i="ft">(주)하우스바이하우스, 대표 박준재, <span style="white-space:nowrap">사업자등록번호 610-88-02803</span></span><span>© 2026 HOUSE BY HOUSE</span></footer>
+<script>
+{
+// 각 항목: [일본어, 중국어, 영어]. 한국어는 위 본문을 그대로 사용합니다.
+const T={
+hero:["HOUSE BY HOUSEは、milloarchive、MILLO WOMEN、aetoaを展開するファッションハウスです。","HOUSE BY HOUSE 是经营 milloarchive、MILLO WOMEN、aetoa 的时装公司。","HOUSE BY HOUSE is the fashion house behind milloarchive, MILLO WOMEN and aetoa."],
+c1:["韓国のドメスティックブランドで長年培った経験とノウハウをもとに、2020年にmilloarchiveとMILLO WOMENを始めました。","凭借在韩国本土品牌多年积累的经验，我们于2020年创立了 milloarchive 与 MILLO WOMEN。","We started milloarchive and MILLO WOMEN in 2020, building on years of experience at Korean domestic brands."],
+c2:["新しいウィメンズブランドaetoaへと領域を広げ、カフェブランドposttextとともに、日常に寄り添うF&Bへ歩みを進めています。","随后拓展至全新女装品牌 aetoa，并以咖啡品牌 posttext 迈入贴近日常的餐饮领域。","We have since added the womenswear label aetoa and, with our cafe posttext, moved into food and drink for everyday life."],
+f1:["会社名","公司名称","Company"],v1:["HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD"],
+f2:["代表","代表","CEO"],v2:["朴俊宰（Park Jun Jae）","朴俊宰（Park Jun Jae）","Park Jun Jae"],
+f3:["ブランド開始","品牌创立","Brands since"],v3:["2020年","2020年","2020"],
+f4:["事業内容","业务领域","Business"],v4:["ファッションブランドの企画・運営、直営店、国内外の卸売、カフェ","时装品牌企划与运营、直营门店、国内外批发、咖啡馆","Fashion brands, own stores, domestic and international wholesale, cafe"],
+f5:["事業者登録番号（韓国）","营业执照号（韩国）","Business registration no."],
+f6:["本社","总部","Head office"],v6:["ソウル市城東区東湖路88（04725）","首尔市城东区东湖路88号（04725）","88 Dongho-ro, Seongdong-gu, Seoul 04725, Korea"],
+f7:["日本法人","日本法人","Japan"],v7:["株式会社ハウスバイハウスＪＡＰＡＮ<br>東京都渋谷区神南1-12-14 渋谷宮田ビル","HOUSE BY HOUSE JAPAN<br>东京都涩谷区神南1-12-14 涩谷宫田大厦","HOUSE BY HOUSE JAPAN<br>Shibuya Miyata Bldg., 1-12-14 Jinnan, Shibuya-ku, Tokyo"],
+b1t:["メンズウェア","男装","Menswear"],b1:["2020年にソウルで始まったメンズデザイナーブランド。日常性と実用性にトレンドを加え、日常着の新しい選択肢を提案しながら、カテゴリーを広げています。","2020年始于首尔的男装设计师品牌。在日常与实用之上融入潮流，为日常着装提供另一种选择，并不断拓展品类。","A menswear designer brand founded in Seoul in 2020. It adds a sense of trend to practical everyday clothes and keeps expanding into new categories."],
+b2t:["ウィメンズウェア","女装","Womenswear"],b2:["構築的なシルエットの完成度の高い服を感覚的なムードで再解釈し、毎シーズン新しい視点で紹介します。","以感性的氛围重新诠释结构感廓形的高完成度服装，每季带来新的视角。","Well-made clothes with structured silhouettes, reinterpreted each season from a new point of view."],
+b3t:["ウィメンズウェア","女装","Womenswear"],b3:["「an equal time of arrival」、同じ到着時間を意味する名前のとおり、時が経っても変わらず着られる日常着を提案します。","名称取自“an equal time of arrival”，意为相同的抵达时间。aetoa 提供历经时间依然可穿的日常服装。","Named after “an equal time of arrival,” aetoa makes everyday clothes that can be worn unchanged as time passes."],
+b4t:["カフェ","咖啡馆","Cafe"],b4:["「書いて、貼る」という意味のカフェ。日常のどこでも気軽に見つけ、心地よく過ごせる空間をつくります。","意为“写下，贴上”的咖啡馆。我们打造日常中随处可寻、让人自在停留的空间。","A cafe whose name means “write it, then post it.” A place that is easy to find and easy to stay in."],
+s1:["聖水フラッグシップストア","圣水旗舰店","Seongsu Flagship Store"],a1:["ソウル市城東区練武場11キル15 1階","首尔市城东区练武场11街15号 1层","1F, 15 Yeonmujang 11-gil, Seongdong-gu, Seoul"],
+s2:["スターフィールド水原店","水原 Starfield 店","Starfield Suwon Store"],a2:["京畿道水原市 スターフィールド水原","京畿道水原市 Starfield 水原","Starfield Suwon, Suwon, Gyeonggi-do"],
+s3:["HOUSE BY HOUSE 安国","HOUSE BY HOUSE 安国","HOUSE BY HOUSE Anguk"],a3:["ソウル市鍾路区尹潽善キル48","首尔市钟路区尹潽善路48号","48 Yunboseon-gil, Jongno-gu, Seoul"],
+map:["地図","地图","Map"],
+r1:["一人で働く会社ではなく、共に働き、共に成長する会社をつくっています。","我们希望打造的不是独自工作的公司，而是一起工作、共同成长的公司。","We are building a company where people work together and grow together."],r2:["募集中の求人（韓国語）","招聘信息（韩语）","Open positions (Korean)"],
+ft:["HOUSEBYHOUSE CO.,LTD, 代表 朴俊宰, 事業者登録番号 610-88-02803","HOUSEBYHOUSE CO.,LTD, 代表 朴俊宰, 营业执照号 610-88-02803","HOUSEBYHOUSE CO.,LTD, CEO Park Jun Jae, Business registration no. 610-88-02803"]
+};
+const LS=["ja","zh","en"],els=[...document.querySelectorAll("[data-i]")];
+els.forEach(e=>e._ko=e.innerHTML);
+const set=l=>{if(l!=="ko"&&!LS.includes(l))l="ko";document.documentElement.lang=l;
+ els.forEach(e=>e.innerHTML=l==="ko"?e._ko:T[e.dataset.i][LS.indexOf(l)]);
+ document.querySelectorAll("#lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l))};
+document.getElementById("lang").onclick=e=>{const l=e.target.dataset.l;if(!l)return;set(l);try{localStorage.setItem("hbh-lang",l)}catch(_){}};
+const q=new URLSearchParams(location.search).get("lang");
+let l=({jp:"ja",cn:"zh",kr:"ko"})[q]||q;
+if(!l)try{l=localStorage.getItem("hbh-lang")}catch(_){}
+set(l||"ko");
+const nav=[...document.querySelectorAll("#nav a")],secs=nav.map(a=>document.querySelector(a.hash));
+const spy=()=>{const y=innerHeight*.35;let k=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=y)k=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)k=nav.length-1;nav.forEach((a,i)=>a.classList.toggle("on",i===k))};
+addEventListener("scroll",spy,{passive:true});spy();
+}
+</script>
+</body>
+</html>
