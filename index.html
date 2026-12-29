@@ -73,14 +73,56 @@ footer.open #info{grid-template-rows:1fr;visibility:visible}
 #now a{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .4s;padding:10px 0}
 #now a.on{opacity:1;visibility:visible}
 #v-brands .lead{grid-column:1/5;font-size:19px;line-height:1.55}
+.v .lead{min-height:89px}
+#v-stores .lead,#v-contact .lead,#v-company .lead{font-size:19px;line-height:1.55}
+#v-stores .l2{grid-column:4/7}
+.sr .r{grid-template-columns:1fr 1fr}
+.sr .d .lk{align-items:flex-start}
+/* 사진 넘기기 */
+.ct{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:2px}
+.ct::-webkit-scrollbar{display:none}
+.pg{flex:0 0 100%;scroll-snap-align:start;display:flex;gap:8px}
+.pg img{display:block;min-width:0;flex:1 1 0;width:100%;height:auto;object-fit:cover;background:#f4f4f4}
+.sr .pg img{aspect-ratio:5/2}
+.cc .pg img{aspect-ratio:660/880}.cc .pg img:only-child{aspect-ratio:1328/880}
+.cn{display:flex;align-items:center;gap:4px;font-size:14px;min-height:44px}
+.cl{margin-right:auto;font-weight:600}.ci{color:var(--mute);margin-right:12px;font-variant-numeric:tabular-nums}
+.cn button{width:36px;height:40px;text-align:center}
+.cn button:disabled{color:#c4c4c4;cursor:default}
+.si{display:grid;grid-template-columns:2fr 1fr 2.4fr;gap:8px var(--g);font-size:14px;line-height:1.55;margin:6px 0 18px}
+.si dt{color:var(--mute)}
+.ig summary{list-style:none;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.ig summary::-webkit-details-marker{display:none}
+.ig summary::after{content:"+";display:inline-block;margin-left:5px}.ig[open] summary::after{content:"–"}
+.ig>div{display:grid;gap:6px;padding-top:8px}
+/* 회사 */
+.ca{grid-column:1/4;padding-right:24px}.ca .facts{margin-top:36px}.cc{grid-column:4/7}
+/* 문의 */
+.cf{grid-column:1/4;padding-right:24px}.cb{grid-column:4/7;padding-top:121px}
+#qf{border-top:1px solid #111;margin-top:32px;padding-top:26px;max-width:640px}
+#qf h2,.cb h2{font-size:15px;font-weight:600}#qf h2{margin-bottom:26px}
+.fd{border:0;margin:0 0 22px;min-width:0}
+.fd>label,.fd legend{display:block;font-weight:600;margin-bottom:8px}.fd label i{font-style:normal;font-weight:400;color:var(--mute);margin-left:6px}
+.fd input:not([type=radio]),.fd textarea{display:block;width:100%;font:inherit;font-size:16px;color:#111;background:#f4f4f4;border:1px solid #f4f4f4;border-radius:0;padding:12px 14px;outline:0;resize:vertical;-webkit-appearance:none}
+.fd input:not([type=radio]):focus,.fd textarea:focus{border-color:#111}
+.pk{display:flex;flex-wrap:wrap;gap:8px}.pk label{position:relative;cursor:pointer}
+.pk input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.pk span{display:block;padding:9px 15px;border:1px solid #e0e0e0}.pk input:checked+span{border-color:#111;font-weight:600}.pk input:focus-visible+span{outline:1px solid #111;outline-offset:2px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sb{background:#1a1a1a;color:#fff;font-weight:600;padding:13px 30px;text-align:center}.sb:hover{background:#000}
+.nt{color:#666;font-size:13px;line-height:1.7;margin-top:14px}
+.cb h2{border-top:1px solid #111;padding:26px 0 14px}
+.cb ul{width:100%;border:0}.cb li{border-bottom:1px solid #e0e0e0}.cb li:last-child{border-bottom-color:#111}
+.cb li a{display:grid;grid-template-columns:1fr 2fr;column-gap:var(--g);align-items:center;min-height:56px}.cb li a:hover{text-decoration:none}
+.cb li span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.cb b{font-weight:600}
 html:not(.home) #num,html:not(.home) #now{display:none}
-main{padding:calc(var(--h) + 40px) 0 calc(var(--f) + 40px)}
+main{padding:calc(var(--h) + 30px) 0 calc(var(--f) + 40px)}
 .v{position:relative}
 .js .v:not(.on){display:none}
 .lead{grid-column:1/4;text-wrap:pretty;font-size:21px;line-height:1.45;letter-spacing:-.02em}
 .lead p+p{margin-top:1.45em}
 h1,h2{font-weight:400;font-size:inherit;letter-spacing:inherit;line-height:inherit}
-.list{position:relative;margin:44px var(--m) 0;min-height:250px}
+.list{position:relative;margin:32px var(--m) 0;min-height:250px}
 .list.top{margin-top:0}
 ul{list-style:none;width:calc(50% - var(--g)/2);border-top:1px solid #111}
 li{border-bottom:1px solid #111}
@@ -90,9 +132,8 @@ li{border-bottom:1px solid #111}
 /* 브랜드: 왼쪽 로고 목록, 오른쪽 사진 4장과 설명 */
 .bt{min-height:470px}
 .r i{font-style:normal;white-space:nowrap}
-.bt ul{width:calc((100% - var(--g)*2)/3)}
 .bt .r{grid-template-columns:1fr 1fr;align-items:center;min-height:68px;padding:0;font-size:14px;line-height:1.4}
-.bt .d{font-size:16px;line-height:1.6;left:calc((100% + var(--g))/3);width:calc((100% + var(--g))*2/3 - var(--g));padding-top:0}
+.bt .d{font-size:16px;line-height:1.6;padding-top:0}
 .ph{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px}
 .ph img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#f4f4f4}
 .d{position:absolute;top:0;left:calc(50% + var(--g)/2);width:calc(50% - var(--g)/2);padding-top:11px;font-size:17px;line-height:1.55}
@@ -117,6 +158,10 @@ html.lock header nav,html.lock #lang,html.lock footer,html.lock main{display:non
 #gate .f:focus-within{box-shadow:0 1px 0 #111}
 #gate button{padding:0 0 0 16px;min-height:44px}
 #gate small{display:block;min-height:1.5em;font-size:13px;margin-top:6px}
+/* 목록은 왼쪽, 내용은 오른쪽에 나란히 (내용이 길면 페이지도 길어짐) */
+@media(min-width:761px){.bt ul{width:100%;border:0;display:grid;grid-template-columns:calc((100% - var(--g)*2)/3) minmax(0,1fr);grid-template-rows:repeat(4,auto) 1fr;column-gap:var(--g)}
+.bt li{display:contents}.bt .r{grid-column:1;border-bottom:1px solid #111}.bt li:first-child .r{border-top:1px solid #111}
+.bt .d{position:static;grid-column:2;grid-row:1/-1;width:auto}}
 @media(max-width:1100px) and (min-width:761px){
 header{grid-template-columns:1.5fr .4fr 1fr 1fr 1fr 2.1fr}.logo svg{height:14px!important;width:159px!important}nav a{font-size:14px}#lang button{padding:0 4px;font-size:12px}#lang{margin-right:-4px}
 .bt .r{grid-template-columns:1fr;align-content:center;gap:6px;min-height:84px}
@@ -143,7 +188,13 @@ ul,.bt ul{width:100%}
 .ph{grid-template-columns:1fr 1fr;gap:6px;margin-bottom:18px}
 .d p+.lk{margin-top:14px}
 .lk a{padding:8px 0}
-.facts{grid-column:1/-1;margin-top:48px}
+.facts,.ca .facts{margin-top:36px}
+.v .lead{min-height:0}.lead,#v-stores .l2,#v-stores .lead,#v-contact .lead,#v-company .lead{grid-column:1/-1;font-size:17px}.l2{margin-top:14px}
+.ca,.cc,.cf,.cb{grid-column:1/-1;padding:0}.cc{margin-top:36px}.cb{margin-top:56px}
+#qf{margin-top:32px}.sr .pg img{aspect-ratio:5/3}
+.si{grid-template-columns:1fr;gap:6px}.si>div,.si>div:nth-child(1){grid-column:auto;display:grid;grid-template-columns:72px 1fr}
+.sr .r{grid-template-columns:1fr 1.2fr}.sr .r span:last-child{text-align:left}.sr .r .n{font-size:15px}
+.cb li a{grid-template-columns:128px 1fr}
 footer{font-size:12px}
 #now{display:none}
 #num{left:61%}#num button{width:28px}#co i{margin-left:7px}
@@ -175,10 +226,14 @@ footer{font-size:12px}
 <li id="b-pt"><button type="button" class="r"><svg class="lg" role="img" aria-label="posttext" viewBox="0 0 838 217" style="height:22px;width:85.0px"><use href="#l-pt"/></svg><span>Cafe (F&amp;B)</span></button><div class="d"><div class="ph"><img src="images/brands/pt1.webp" alt="posttext 1" width="720" height="960" loading="lazy"><img src="images/brands/pt2.webp" alt="posttext 2" width="720" height="960" loading="lazy"><img src="images/brands/pt3.webp" alt="posttext 3" width="720" height="960" loading="lazy"><img src="images/brands/pt4.webp" alt="posttext 4" width="720" height="960" loading="lazy"></div><p data-i="b4">‘쓰고, 붙인다’는 뜻의 카페입니다. 일상 어디서든 쉽게 찾고 편하게 머무를 수 있는 공간을 만듭니다.</p><p class="lk"><a href="https://posttextseoul.com" target="_blank" rel="noopener" data-i="os">공식 홈페이지</a><a href="https://www.instagram.com/posttext.seoul/" target="_blank" rel="noopener">Instagram</a><a href="https://naver.me/GArpmKBl" target="_blank" rel="noopener">NAVER Map</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8F%AC%EC%8A%A4%ED%8A%B8%ED%85%8D%EC%8A%A4%ED%8A%B8%20%EC%95%88%EA%B5%AD%EC%A0%90&amp;query_place_id=ChIJxZarRRSjfDURvXJlPWq5Q14" target="_blank" rel="noopener">Google Maps</a></p></div></li>
 </ul></div>
 </section>
-<section class="v" id="v-stores"><div class="list top st"><ul><li><button type="button" class="r"><span class="n" data-i="s1">성수 플래그십 스토어</span><span data-i="a1">서울 성동구 연무장11길 15, 1층</span><span class="e"></span></button><div class="d"><p>milloarchive<br>MILLO WOMEN</p><p class="lk"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%97%B0%EB%AC%B4%EC%9E%A511%EA%B8%B8%2015" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_house/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n" data-i="s2">수원 스타필드 스토어</span><span data-i="a2">경기 수원시 스타필드 수원</span><span class="e"></span></button><div class="d"><p class="lk"><a href="https://map.naver.com/p/search/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EC%88%98%EC%9B%90" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_suwon/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n" data-i="s3">하우스바이하우스 안국</span><span data-i="a3">서울 종로구 윤보선길 48</span><span class="e"></span></button><div class="d"><p>1F milloarchive<br>2F MILLO WOMEN<br>3F aetoa<br>4F posttext</p><p class="lk"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A4%EB%B3%B4%EC%84%A0%EA%B8%B8%2048" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_chapter/" target="_blank" rel="noopener">Instagram</a></p></div></li></ul></div></section>
-<section class="v" id="v-company"><div class="g">
-  <div class="lead"><p data-i="c1">로컬 도메스틱 브랜드에서 오랜 기간 쌓아온 경험과 노하우를 바탕으로 2020년 milloarchive와 MILLO WOMEN을 시작했습니다.</p><p data-i="c2">새로운 우먼 브랜드 aetoa로 영역을 넓혔고, 카페 브랜드 posttext와 함께 일상 속에 스며드는 F&amp;B로 걸음을 이어 갑니다.</p></div>
-  <dl class="facts">
+<section class="v" id="v-stores">
+  <div class="g"><div class="lead"><p data-i="s01">하우스바이하우스는 현재 국내 5개의 거점 스토어를 운영 중이며, 1개의 포스트텍스트 카페 안국점을 운영하고 있습니다.</p></div><div class="lead l2"><p data-i="s02">일본 법인 설립(2026.9)과 함께 현재 일본 현지 플래그십 스토어 오픈을 준비 중에 있으며, 추가적으로 한남, 합정, 명동을 기준으로 새로운 거점 스토어 오픈을 준비 중에 있습니다.</p></div></div>
+  <div class="list bt sr"><ul>
+<li><button type="button" class="r"><span class="n" data-i="s1">성수 플래그십 스토어</span><span data-i="a1">서울 성동구 연무장11길 15, 1층</span></button><div class="d"><div class="cr "><div class="ct" tabindex="0"><div class="pg"><img src="images/stores/ss1.webp" alt="성수 플래그십 스토어 1" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/ss2.webp" alt="성수 플래그십 스토어 2" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/ss3.webp" alt="성수 플래그십 스토어 3" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/ss4.webp" alt="성수 플래그십 스토어 4" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/ss5.webp" alt="성수 플래그십 스토어 5" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/ss6.webp" alt="성수 플래그십 스토어 6" width="1500" height="900" loading="lazy"></div></div><div class="cn"><span class="cl"></span><span class="ci"></span><button type="button" class="cp" aria-label="이전 사진">←</button><button type="button" class="cx" aria-label="다음 사진">→</button></div></div><dl class="si"><div><dt data-i="n2s">주소</dt><dd data-i="a1">서울 성동구 연무장11길 15, 1층</dd></div><div><dt data-i="t3">연락처</dt><dd><a href="tel:+821082410216">010-8241-0216</a></dd></div><div><dt data-i="hr">운영시간</dt><dd data-i="h1">매일 11:00 – 21:00</dd></div></dl><p class="lk"><a href="https://www.instagram.com/milloarchive_house/" target="_blank" rel="noopener">Instagram</a><a href="https://pf.kakao.com/_EXrvT" target="_blank" rel="noopener">KakaoTalk</a><a href="https://line.me/R/ti/p/@144odtvm" target="_blank" rel="noopener">LINE</a><a href="https://naver.me/FTX60Kgz" target="_blank" rel="noopener">NAVER Map</a><a href="https://maps.app.goo.gl/ejmMJnqLztdewDMC6" target="_blank" rel="noopener">Google Maps</a></p></div></li>
+<li><button type="button" class="r"><span class="n" data-i="s2">수원 스타필드 스토어</span><span data-i="a2">경기 수원시 장안구 수성로 175, 4층</span></button><div class="d"><div class="cr "><div class="ct" tabindex="0"><div class="pg"><img src="images/stores/sw1.webp" alt="수원 스타필드 스토어 1" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/sw2.webp" alt="수원 스타필드 스토어 2" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/sw3.webp" alt="수원 스타필드 스토어 3" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/sw4.webp" alt="수원 스타필드 스토어 4" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/sw5.webp" alt="수원 스타필드 스토어 5" width="1500" height="900" loading="lazy"></div><div class="pg"><img src="images/stores/sw6.webp" alt="수원 스타필드 스토어 6" width="1500" height="900" loading="lazy"></div></div><div class="cn"><span class="cl"></span><span class="ci"></span><button type="button" class="cp" aria-label="이전 사진">←</button><button type="button" class="cx" aria-label="다음 사진">→</button></div></div><dl class="si"><div><dt data-i="n2s">주소</dt><dd data-i="a2">경기 수원시 장안구 수성로 175, 4층</dd></div><div><dt data-i="t3">연락처</dt><dd><a href="tel:+821056510331">010-5651-0331</a></dd></div><div><dt data-i="hr">운영시간</dt><dd data-i="h2">매일 10:00 – 22:00</dd></div></dl><p class="lk"><a href="https://www.instagram.com/milloarchive_suwon/" target="_blank" rel="noopener">Instagram</a><a href="https://pf.kakao.com/_EXrvT" target="_blank" rel="noopener">KakaoTalk</a><a href="https://line.me/R/ti/p/@144odtvm" target="_blank" rel="noopener">LINE</a><a href="https://naver.me/GlRNZcDP" target="_blank" rel="noopener">NAVER Map</a><a href="https://maps.app.goo.gl/GjrFBopYr248bZxq8" target="_blank" rel="noopener">Google Maps</a></p></div></li>
+<li><button type="button" class="r"><span class="n" data-i="s3">하우스바이하우스 안국</span><span data-i="a3">서울 종로구 윤보선길 48, 1–4층</span></button><div class="d"><div class="cr "><div class="ct" tabindex="0"><div class="pg" data-t="1F milloarchive"><img src="images/stores/ag1.webp" alt="안국 1F milloarchive" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="1F milloarchive"><img src="images/stores/ag2.webp" alt="안국 1F milloarchive" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="2F MILLO WOMEN"><img src="images/stores/ag3.webp" alt="안국 2F MILLO WOMEN" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="2F MILLO WOMEN"><img src="images/stores/ag4.webp" alt="안국 2F MILLO WOMEN" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="3F aetoa"><img src="images/stores/ag5.webp" alt="안국 3F aetoa" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="4F posttext"><img src="images/stores/ag6.webp" alt="안국 4F posttext" width="1500" height="900" loading="lazy"></div><div class="pg" data-t="4F posttext"><img src="images/stores/ag7.webp" alt="안국 4F posttext" width="1500" height="900" loading="lazy"></div></div><div class="cn"><span class="cl"></span><span class="ci"></span><button type="button" class="cp" aria-label="이전 사진">←</button><button type="button" class="cx" aria-label="다음 사진">→</button></div></div><dl class="si"><div><dt data-i="n2s">주소</dt><dd data-i="a3">서울 종로구 윤보선길 48, 1–4층</dd></div><div><dt data-i="t3">연락처</dt><dd><a href="tel:+821080290880">010-8029-0880</a></dd></div><div><dt data-i="hr">운영시간</dt><dd data-i="h3">매일 11:00 – 20:00 (4층 posttext 11:00 – 19:00, 월요일 휴무)</dd></div></dl><div class="lk"><details class="ig"><summary>Instagram</summary><div><a href="https://www.instagram.com/milloarchive_chapter/" target="_blank" rel="noopener">milloarchive_chapter</a><a href="https://www.instagram.com/millowomen_chapter/" target="_blank" rel="noopener">millowomen_chapter</a><a href="https://www.instagram.com/shop.aetoa/" target="_blank" rel="noopener">shop.aetoa</a><a href="https://www.instagram.com/posttext.seoul/" target="_blank" rel="noopener">posttext.seoul</a></div></details><a href="https://pf.kakao.com/_EXrvT" target="_blank" rel="noopener">KakaoTalk</a><a href="https://line.me/R/ti/p/@144odtvm" target="_blank" rel="noopener">LINE</a><a href="https://naver.me/5IfZrH1l" target="_blank" rel="noopener">NAVER Map</a><a href="https://maps.app.goo.gl/NKeNchaR2WRnQX9q6" target="_blank" rel="noopener">Google Maps</a></div></div></li>
+</ul></div></section>
+<section class="v" id="v-company"><div class="g"><div class="ca"><div class="lead"><p data-i="c1">로컬 도메스틱 브랜드에서 오랜 기간 쌓아온 경험과 노하우를 바탕으로 2020년 milloarchive와 MILLO WOMEN을 시작했습니다.</p><p data-i="c2">새로운 우먼 브랜드 aetoa로 영역을 넓혔고, 카페 브랜드 posttext와 함께 일상 속에 스며드는 F&amp;B로 걸음을 이어 갑니다.</p></div><dl class="facts">
     <div><dt data-i="f1">회사명</dt><dd data-i="v1">(주)하우스바이하우스<br>HOUSEBYHOUSE CO.,LTD</dd></div>
     <div><dt data-i="f2">대표</dt><dd data-i="v2">박준재</dd></div>
     <div><dt data-i="f3">브랜드 시작</dt><dd data-i="v3">2020년</dd></div>
@@ -186,17 +241,21 @@ footer{font-size:12px}
     <div><dt data-i="f5">사업자등록번호</dt><dd>610-88-02803</dd></div>
     <div><dt data-i="f6">본사</dt><dd data-i="v6">04725 서울 성동구 동호로 88</dd></div>
     <div><dt data-i="f7">일본 법인</dt><dd data-i="v7">HOUSE BY HOUSE JAPAN<br>도쿄도 시부야구 진난 1-12-14 시부야 미야타 빌딩</dd></div>
-  </dl>
-</div></section>
+  </dl></div><div class="cr cc"><div class="ct" tabindex="0"><div class="pg"><img src="images/company/1.webp" alt="하우스바이하우스 1" width="1331" height="880" loading="lazy"></div><div class="pg"><img src="images/company/2.webp" alt="하우스바이하우스 2" width="660" height="880" loading="lazy"><img src="images/company/3.webp" alt="하우스바이하우스 3" width="660" height="880" loading="lazy"></div><div class="pg"><img src="images/company/4.webp" alt="하우스바이하우스 4" width="660" height="880" loading="lazy"><img src="images/company/5.webp" alt="하우스바이하우스 5" width="660" height="880" loading="lazy"></div><div class="pg"><img src="images/company/6.webp" alt="하우스바이하우스 6" width="1331" height="880" loading="lazy"></div><div class="pg"><img src="images/company/7.webp" alt="하우스바이하우스 7" width="660" height="880" loading="lazy"><img src="images/company/8.webp" alt="하우스바이하우스 8" width="660" height="880" loading="lazy"></div><div class="pg"><img src="images/company/9.webp" alt="하우스바이하우스 9" width="660" height="880" loading="lazy"><img src="images/company/10.webp" alt="하우스바이하우스 10" width="660" height="880" loading="lazy"></div></div><div class="cn"><span class="cl"></span><span class="ci"></span><button type="button" class="cp" aria-label="이전 사진">←</button><button type="button" class="cx" aria-label="다음 사진">→</button></div></div></div></section>
 <section class="v" id="v-contact"><div class="g">
-  <div class="lead"><p data-i="t0">제휴, 도매, 브랜드 관련 문의는 메일로 보내 주세요.</p></div>
-  <dl class="facts">
-    <div><dt data-i="t1">제휴·도매 문의</dt><dd><a href="mailto:head@milloarchive.com">head@milloarchive.com</a></dd></div>
-    <div><dt>aetoa</dt><dd><a href="mailto:head@aetoa.com">head@aetoa.com</a></dd></div>
-    <div><dt>posttext</dt><dd><a href="mailto:head@posttextseoul.com">head@posttextseoul.com</a></dd></div>
-    <div><dt data-i="t2">채용 문의</dt><dd><a href="mailto:recruit@milloarchive.com">recruit@milloarchive.com</a></dd></div>
-    <div><dt data-i="f6">본사</dt><dd><span data-i="v6">04725 서울 성동구 동호로 88</span><br><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%8F%99%ED%98%B8%EB%A1%9C%2088" target="_blank" rel="noopener" data-i="map">지도</a></dd></div>
-  </dl>
+  <div class="cf"><div class="lead"><p data-i="t0">브랜드 협업, 제휴, 도매 그리고 기타 관련된 모든 문의는 메일로 발송해 주시면 감사하겠습니다.<br>담당자 확인 후 빠른 시일 내에 연락드리겠습니다.</p></div>
+  <form id="qf"><h2 data-i="q0">문의하기</h2>
+    <fieldset class="fd"><legend data-i="q1">분류</legend><div class="pk"><label><input type="radio" name="kind" value="브랜드 협업" checked><span data-i="k1">브랜드 협업</span></label><label><input type="radio" name="kind" value="제휴"><span data-i="k2">제휴</span></label><label><input type="radio" name="kind" value="도매"><span data-i="k3">도매</span></label><label><input type="radio" name="kind" value="기타"><span data-i="k4">기타</span></label></div></fieldset>
+    <fieldset class="fd"><legend data-i="q2">브랜드</legend><div class="pk"><label><input type="radio" name="brand" value="하우스바이하우스" checked><span data-i="k0">하우스바이하우스</span></label><label><input type="radio" name="brand" value="milloarchive"><span>milloarchive</span></label><label><input type="radio" name="brand" value="MILLO WOMEN"><span>MILLO WOMEN</span></label><label><input type="radio" name="brand" value="aetoa"><span>aetoa</span></label><label><input type="radio" name="brand" value="posttext"><span>posttext</span></label></div></fieldset>
+    <div class="fd"><label for="q-title"><span data-i="q3">제목</span></label><input id="q-title" name="title" type="text" required maxlength="120"></div>
+    <div class="fd"><label for="q-body" data-i="q4">내용</label><textarea id="q-body" name="body" rows="6" required maxlength="1500"></textarea></div>
+    <div class="f2"><div class="fd"><label for="q-company"><span data-i="q5">회사명</span><i data-i="opt">선택</i></label><input id="q-company" name="company" type="text" autocomplete="organization" maxlength="120"></div><div class="fd"><label for="q-name"><span data-i="q6">이름</span></label><input id="q-name" name="name" type="text" required autocomplete="name" maxlength="120"></div></div>
+    <div class="f2"><div class="fd"><label for="q-email"><span data-i="q7">이메일</span></label><input id="q-email" name="email" type="email" required autocomplete="email" maxlength="120"></div><div class="fd"><label for="q-tel"><span data-i="q8">연락처</span><i data-i="opt">선택</i></label><input id="q-tel" name="tel" type="tel" autocomplete="tel" maxlength="120"></div></div>
+    <button type="submit" class="sb" data-i="q9">문의 보내기</button>
+    <p class="nt" id="qm" role="status" data-i="qn">버튼을 누르면 작성하신 내용이 담긴 메일 창이 열립니다. 메일 창에서 보내기를 누르시면 접수됩니다.</p>
+  </form></div>
+  <div class="cb"><h2 data-i="c0">브랜드별 문의</h2><ul><li><a href="mailto:head@milloarchive.com" aria-label="milloarchive head@milloarchive.com"><svg class="lg" role="img" aria-label="milloarchive" viewBox="0 0 709.75 100" style="height:15px;width:106.5px"><use href="#l-ma"/></svg><span>head@milloarchive.com</span></a></li><li><a href="mailto:head@millowomen.com" aria-label="MILLO WOMEN head@millowomen.com"><svg class="lg" role="img" aria-label="MILLO WOMEN" viewBox="0 0 900.09 100" style="height:14px;width:126.0px"><use href="#l-mw"/></svg><span>head@millowomen.com</span></a></li><li><a href="mailto:head@aetoa.com" aria-label="aetoa head@aetoa.com"><svg class="lg" role="img" aria-label="aetoa" viewBox="0 0 337.29 100" style="height:17px;width:57.3px"><use href="#l-at"/></svg><span>head@aetoa.com</span></a></li><li><a href="mailto:head@posttextseoul.com" aria-label="posttext head@posttextseoul.com"><svg class="lg" role="img" aria-label="posttext" viewBox="0 0 838 217" style="height:22px;width:85.0px"><use href="#l-pt"/></svg><span>head@posttextseoul.com</span></a></li><li><a href="mailto:recruit@housebyhouse.company"><b data-i="t2">채용 문의</b><span>recruit@housebyhouse.company</span></a></li><li><a href="sms:+821055150809"><b data-i="t3">연락처</b><span>010-5515-0809</span></a></li></ul>
+  <p class="nt" data-i="cnt">* 기업 공용 대표 번호로 전화 연결이 어렵습니다.<br>* 용무 등 문의 주실 부분을 문자로 전달해 주시면 확인 후 안내드리겠습니다.</p></div>
 </div></section>
 </main>
 <footer id="ft"><div class="fr"><button type="button" id="co" aria-expanded="false" aria-controls="info"><span data-i="cn">(주)하우스바이하우스</span><i></i></button><div id="num" role="group" aria-label="Lookbook"><button type="button" aria-label="milloarchive">1</button><button type="button" aria-label="MILLO WOMEN">2</button><button type="button" aria-label="aetoa">3</button><button type="button" aria-label="posttext">4</button></div><div id="now"><a href="#brands/ma"><svg class="lg" role="img" aria-label="milloarchive" viewBox="0 0 709.75 100" style="height:15px;width:106.5px"><use href="#l-ma"/></svg></a><a href="#brands/mw"><svg class="lg" role="img" aria-label="MILLO WOMEN" viewBox="0 0 900.09 100" style="height:14px;width:126.0px"><use href="#l-mw"/></svg></a><a href="#brands/at"><svg class="lg" role="img" aria-label="aetoa" viewBox="0 0 337.29 100" style="height:17px;width:57.3px"><use href="#l-at"/></svg></a><a href="#brands/pt"><svg class="lg" role="img" aria-label="posttext" viewBox="0 0 838 217" style="height:22px;width:85.0px"><use href="#l-pt"/></svg></a></div><a class="rc" href="https://recruit.milloarchive.com" target="_blank" rel="noopener">Recruit</a></div>
@@ -204,10 +263,9 @@ footer{font-size:12px}
   <div><dt data-i="f2">대표</dt><dd data-i="v2">박준재</dd></div>
   <div><dt data-i="f5">사업자등록번호</dt><dd>610-88-02803</dd></div>
   <div><dt data-i="n1">대표 번호</dt><dd><a href="tel:+821055150809" data-i="n1v">010-5515-0809</a></dd></div>
-  <div><dt data-i="n2">사업자 주소</dt><dd data-i="v6">04725 서울 성동구 동호로 88</dd></div>
+  <div><dt data-i="n2">사업자 주소</dt><dd data-i="n2v">04725 서울 성동구 동호로 88,<br>지하 1층 B02호, 지상 1층 102호 (금호동4가, 새한빌딩)</dd></div>
   <div><dt data-i="n3">대표 메일</dt><dd><a href="mailto:head@milloarchive.com">head@milloarchive.com</a></dd></div>
-  <!-- 계좌번호: 아래 dd 안의 문구를 '은행명 계좌번호 (예금주)'로 바꾸고 data-i="n4v"는 지우면 모든 언어에 똑같이 나옵니다 -->
-  <div><dt data-i="n4">계좌 번호</dt><dd data-i="n4v">메일로 문의해 주세요</dd></div>
+  <div><dt data-i="n4">계좌 번호</dt><dd data-i="n4v">신한은행 100-036-091620<br>(주)하우스바이하우스</dd></div>
 </dl></div></div></footer>
 <script>
 {
@@ -228,15 +286,42 @@ b2:["MILLO WOMENは多様性を尊重し、新しい試みを通じて、構築�
 b3:["aetoaは洗練された感性をもとに、時が経っても変わらず着られる日常着を提案します。<br>「an equal time of arrival」、同じ到着時間を意味する名前のとおり、時間の制約を超えた、均整のとれたしなやかな美しさを表現します。", "aetoa 以精致的感性为基础，提供历经时间依然可穿的日常服装。<br>名称取自“an equal time of arrival”，意为相同的抵达时间，表达超越时间限制的均衡而柔和的美。", "With a refined sensibility, aetoa makes everyday clothes that can be worn unchanged as time passes.<br>True to its name, ‘an equal time of arrival’, it expresses a balanced, supple beauty beyond the limits of time."],
 b4:["「書いて、貼る」という意味のカフェ。日常のどこでも気軽に見つけ、心地よく過ごせる空間をつくります。","意为“写下，贴上”的咖啡馆。我们打造日常中随处可寻、让人自在停留的空间。","A cafe whose name means “write it, then post it.” A place that is easy to find and easy to stay in."],
 s1:["聖水フラッグシップストア","圣水旗舰店","Seongsu Flagship Store"],a1:["ソウル市城東区練武場11キル15 1階","首尔市城东区练武场11街15号 1层","1F, 15 Yeonmujang 11-gil, Seongdong-gu, Seoul"],
-s2:["スターフィールド水原店","水原 Starfield 店","Starfield Suwon Store"],a2:["京畿道水原市 スターフィールド水原","京畿道水原市 Starfield 水原","Starfield Suwon, Suwon, Gyeonggi-do"],
-s3:["HOUSE BY HOUSE 安国","HOUSE BY HOUSE 安国","HOUSE BY HOUSE Anguk"],a3:["ソウル市鍾路区尹潽善キル48","首尔市钟路区尹潽善路48号","48 Yunboseon-gil, Jongno-gu, Seoul"],
+s2:["スターフィールド水原店","水原 Starfield 店","Starfield Suwon Store"],a2:["京畿道水原市長安区水城路175 4階", "京畿道水原市长安区水城路175号 4层", "4F, 175 Suseong-ro, Jangan-gu, Suwon-si, Gyeonggi-do"],
+s3:["HOUSE BY HOUSE 安国","HOUSE BY HOUSE 安国","HOUSE BY HOUSE Anguk"],a3:["ソウル市鍾路区尹潽善キル48 1–4階", "首尔市钟路区尹潽善路48号 1–4层", "1–4F, 48 Yunboseon-gil, Jongno-gu, Seoul"],
 map:["地図","地图","Map"],
 os:["公式サイト","官方网站","Official site"],
 n1:["代表電話","联系电话","Phone"],n1v:["+82 10-5515-0809","+82 10-5515-0809","+82 10-5515-0809"],n2:["所在地","公司地址","Address"],n3:["代表メール","公司邮箱","Email"],
-n4:["口座番号","银行账号","Bank account"],n4v:["メールでお問い合わせください","请通过邮件咨询","Please ask by email"],
-t0:["提携・卸売・ブランドに関するお問い合わせは、メールでお送りください。","合作、批发及品牌相关咨询，请发送邮件与我们联系。","For partnership, wholesale and brand inquiries, please email us."],
-t1:["提携・卸売","合作与批发","Partnership and wholesale"],
-t2:["採用","招聘","Careers"]
+n4:["口座番号","银行账号","Bank account"],n4v:["新韓銀行（Shinhan Bank）100-036-091620<br>HOUSE BY HOUSE", "新韩银行（Shinhan Bank）100-036-091620<br>HOUSE BY HOUSE", "Shinhan Bank 100-036-091620<br>HOUSE BY HOUSE"],
+t0:["ブランドコラボレーション、提携、卸売、その他すべてのお問い合わせは、メールでお送りいただけますと幸いです。<br>担当者が確認のうえ、早めにご連絡いたします。", "品牌合作、商务合作、批发及其他所有咨询，敬请发送邮件与我们联系。<br>负责人确认后将尽快回复。", "For brand collaborations, partnerships, wholesale and any other inquiries, please send us an email.<br>We will review it and get back to you soon."],
+t2:["採用のお問い合わせ", "招聘咨询", "Careers"],
+t3:["連絡先", "联系电话", "Phone"],
+s01:["HOUSE BY HOUSEは現在、韓国国内で5つの拠点ストアと、カフェposttext安国店を運営しています。", "HOUSE BY HOUSE 目前在韩国运营5家据点门店，以及咖啡馆 posttext 安国店。", "HOUSE BY HOUSE currently runs five stores in Korea and one cafe, posttext Anguk."],
+s02:["日本法人の設立（2026年9月）とともに、現在日本でのフラッグシップストアのオープンを準備しています。さらに漢南、合井、明洞を中心に、新たな拠点ストアのオープンも準備中です。", "随着日本法人成立（2026年9月），我们正在筹备日本当地旗舰店，并以汉南、合井、明洞为中心筹备新的据点门店。", "With our Japanese company founded in September 2026, we are preparing a flagship store in Japan. We are also preparing new stores around Hannam, Hapjeong and Myeongdong."],
+n2s:["住所", "地址", "Address"],
+hr:["営業時間", "营业时间", "Hours"],
+h1:["毎日 11:00 – 21:00", "每日 11:00 – 21:00", "Daily 11:00 – 21:00"],
+h2:["毎日 10:00 – 22:00", "每日 10:00 – 22:00", "Daily 10:00 – 22:00"],
+h3:["毎日 11:00 – 20:00（4階 posttext 11:00 – 19:00、月曜定休）", "每日 11:00 – 20:00（4层 posttext 11:00 – 19:00，周一休息）", "Daily 11:00 – 20:00 (4F posttext 11:00 – 19:00, closed Mondays)"],
+n2v:["〒04725 ソウル市城東区東湖路88<br>地下1階 B02号、地上1階 102号", "首尔市城东区东湖路88号（04725）<br>地下1层 B02室、地上1层 102室", "B02 and 102, 88 Dongho-ro, Seongdong-gu,<br>Seoul 04725, Korea"],
+q0:["お問い合わせフォーム", "在线咨询", "Send an inquiry"],
+q1:["分類", "类别", "Type"],
+q2:["ブランド", "品牌", "Brand"],
+q3:["件名", "标题", "Subject"],
+q4:["内容", "内容", "Message"],
+q5:["会社名", "公司名称", "Company"],
+q6:["お名前", "姓名", "Name"],
+q7:["メール", "邮箱", "Email"],
+q8:["電話番号", "电话", "Phone"],
+q9:["送信する", "发送咨询", "Send inquiry"],
+opt:["任意", "选填", "Optional"],
+qn:["ボタンを押すと、入力内容が入ったメール画面が開きます。メール画面で送信すると受付されます。", "点击按钮后，将打开已填写内容的邮件窗口。在邮件窗口中发送即可完成提交。", "The button opens an email with your details filled in. Send that email to submit your inquiry."],
+k0:["HOUSE BY HOUSE", "HOUSE BY HOUSE", "HOUSE BY HOUSE"],
+k1:["ブランドコラボ", "品牌合作", "Collaboration"],
+k2:["提携", "商务合作", "Partnership"],
+k3:["卸売", "批发", "Wholesale"],
+k4:["その他", "其他", "Other"],
+c0:["ブランド別お問い合わせ", "各品牌咨询", "Contact by brand"],
+cnt:["* 会社共用の代表番号のため、お電話でのご対応は難しくなっております。<br>* ご用件をSMSでお送りいただければ、確認のうえご案内いたします。", "* 此为公司公用代表号码，电话较难接通。<br>* 请以短信告知您的事宜，确认后将与您联系。", "* This is a shared company number, so we are rarely able to take calls.<br>* Please text us your inquiry and we will get back to you."]
 };
 T.cn=["HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD"];
 const $=(s,r=document)=>[...r.querySelectorAll(s)],LS=["ja","zh","en"],els=$("[data-i]");
@@ -255,9 +340,20 @@ const view=()=>{let [k,b]=location.hash.slice(1).split("/");if(!["brands","store
  $(".v").forEach(v=>v.classList.toggle("on",v.id==="v-"+k));
  $("nav a").forEach(a=>a.hash==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  const li=b&&document.getElementById("b-"+b);if(li)$(".r",li)[0].click();scrollTo(0,0)};
-$("ul").forEach(u=>{const li=$("li",u),pick=x=>li.forEach(i=>{i.classList.toggle("on",i===x);$(".r",i)[0].setAttribute("aria-expanded",i===x)});
+$(".list ul").forEach(u=>{const li=$("li",u),pick=x=>li.forEach(i=>{i.classList.toggle("on",i===x);$(".r",i)[0].setAttribute("aria-expanded",i===x)});
  li.forEach(i=>{const b=$(".r",i)[0];b.onclick=()=>pick(i);b.onpointerenter=e=>{if(e.pointerType==="mouse"&&innerWidth>760)pick(i)}});pick(li[0])});
 addEventListener("hashchange",view);view();
+// 사진 넘기기 (매장·회사)
+$(".cr").forEach(c=>{const tr=$(".ct",c)[0],pg=[...tr.children],l=$(".cl",c)[0],n=$(".ci",c)[0],p=$(".cp",c)[0],x=$(".cx",c)[0];
+ const at=()=>tr.clientWidth?Math.round(tr.scrollLeft/tr.clientWidth):0,up=()=>{const i=at();n.textContent=`${i+1} / ${pg.length}`;l.textContent=pg[i].dataset.t||"";p.disabled=i===0;x.disabled=i===pg.length-1};
+ const go=d=>tr.scrollTo({left:(at()+d)*tr.clientWidth,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+ p.onclick=()=>go(-1);x.onclick=()=>go(1);tr.addEventListener("scroll",up,{passive:true});up()});
+// 문의 양식: 내용을 채운 메일 창을 엶
+{const TO={"milloarchive":"head@milloarchive.com","aetoa":"head@aetoa.com","posttext":"head@posttextseoul.com"},f=document.getElementById("qf");
+ // MILLO WOMEN은 head@millowomen.com 수신이 확인되면 TO에 추가
+ f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),v=k=>(d[k]||"").trim();
+  const b=[`분류: ${d.kind}`,`브랜드: ${d.brand}`,v("company")&&`회사명: ${v("company")}`,`이름: ${v("name")}`,`이메일: ${v("email")}`,v("tel")&&`연락처: ${v("tel")}`,"",v("body")].filter((s,i)=>s!==""||i>5).join("\r\n");
+  location.href=`mailto:${TO[d.brand]||"head@milloarchive.com"}?subject=${encodeURIComponent(`[${d.brand} ${d.kind}] ${v("title")}`)}&body=${encodeURIComponent(b)}`}}
 // 회사명을 누르면 아래로 회사 정보가 열림
 {const f=document.getElementById("ft"),b=document.getElementById("co"),s=o=>{f.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};
  b.onclick=()=>s(!f.classList.contains("open"));
