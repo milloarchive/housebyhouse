@@ -3,44 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOUSE BY HOUSE</title>
-<meta name="robots" content="noindex, nofollow">
+<title>하우스바이하우스 | HOUSE BY HOUSE</title>
+<meta name="description" content="하우스바이하우스(HOUSE BY HOUSE)는 milloarchive(밀로 아카이브), MILLO WOMEN(밀로 우먼), aetoa(에토아), 카페 posttext를 운영하는 회사입니다.">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://housebyhouse.company/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HOUSE BY HOUSE">
+<meta property="og:title" content="하우스바이하우스 | HOUSE BY HOUSE">
+<meta property="og:description" content="하우스바이하우스(HOUSE BY HOUSE)는 milloarchive(밀로 아카이브), MILLO WOMEN(밀로 우먼), aetoa(에토아), 카페 posttext를 운영하는 회사입니다.">
+<meta property="og:url" content="https://housebyhouse.company/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"HOUSE BY HOUSE","alternateName":["하우스바이하우스","housebyhouse"],"legalName":"(주)하우스바이하우스","url":"https://housebyhouse.company/","address":{"@type":"PostalAddress","streetAddress":"동호로 88","addressLocality":"성동구","addressRegion":"서울특별시","postalCode":"04725","addressCountry":"KR"},"brand":[{"@type":"Brand","name":"milloarchive","url":"https://milloarchive.com"},{"@type":"Brand","name":"MILLO WOMEN","url":"https://www.millowomen.com"},{"@type":"Brand","name":"aetoa","url":"https://www.aetoa.com"},{"@type":"Brand","name":"posttext","url":"https://posttextseoul.com"}]}
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard-jp@1.3.9/dist/web/static/pretendard-jp-dynamic-subset.min.css">
 <style>
-:root{color-scheme:light}
-*{box-sizing:border-box;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-body{margin:0;background:#fff;color:#111}
-main,#gate{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px}
-h1,.w{margin:0;font-size:20px;font-weight:800;letter-spacing:-.01em}
+:root{color-scheme:light;--m:20px;--g:20px;--mute:#767676}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,button,input{font-family:Pretendard,"Pretendard JP",sans-serif;font-weight:400;color:#111;letter-spacing:-.01em}
+html:lang(ja) body,html:lang(ja) button{font-family:"Pretendard JP",Pretendard,sans-serif}
+body{background:#fff;font-size:14px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+html:lang(ja) body,html:lang(zh) body{word-break:normal}
+a{color:inherit;text-decoration:none}
+a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+button{background:none;border:0;cursor:pointer;font-size:inherit;line-height:inherit;text-align:left}
+:focus-visible{outline:1px solid #111;outline-offset:3px}
+.g,header,footer{display:grid;grid-template-columns:repeat(6,1fr);column-gap:var(--g);padding-inline:var(--m)}
+header,footer{position:fixed;inset-inline:0;background:#fff;z-index:2}
+header{top:0;padding-block:18px 14px;align-items:start}
+footer{bottom:0;padding-block:14px 18px}
+.logo{grid-column:1/4;font-size:21px;line-height:1.12;letter-spacing:-.02em}
+.logo:hover{text-decoration:none}
+nav{grid-column:4/7;display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--g)}
+nav a{justify-self:start}
+footer>*{grid-column:span 3}
+footer div{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--g)}
+#lang{display:flex;gap:12px;grid-column:2/4}
+#lang button{color:var(--mute)}#lang button[aria-pressed=true]{color:#111}
+main{padding:172px 0 120px}
+.v{position:relative}
+.js .v:not(.on){display:none}
+.lead{grid-column:1/4;font-size:21px;line-height:1.45;letter-spacing:-.02em}
+.lead p+p{margin-top:1.45em}
+h1,h2{font-weight:400;font-size:inherit;letter-spacing:inherit;line-height:inherit}
+.list{position:relative;margin:112px var(--m) 0;min-height:250px}
+.list.top{margin-top:0}
+ul{list-style:none;width:calc(50% - var(--g)/2);border-top:1px solid #111}
+li{border-bottom:1px solid #111}
+.r{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--g);width:100%;padding:11px 0;font-size:17px;color:var(--mute);transition:color .15s}
+.r:hover,.on>.r{color:#111}
+.st .r{grid-template-columns:1fr 2fr}.st .e{display:none}
+.d{position:absolute;top:0;left:calc(50% + var(--g)/2);width:calc(50% - var(--g)/2);padding-top:11px;font-size:17px;line-height:1.55}
+.js li:not(.on) .d{display:none}
+.d p{max-width:32em}
+.lk{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:14px}
+.d p+.lk{margin-top:28px}
+.lk a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.facts{grid-column:4/7}
+.facts>div{display:grid;grid-template-columns:1fr 2fr;column-gap:var(--g);padding-bottom:14px}
 #gate{display:none}
-html.lock #gate{display:grid}
-html.lock main{display:none}
-form{width:min(100%,320px);display:grid;gap:12px;text-align:center}
-.w{margin-bottom:18px}
-p{margin:0 0 6px;font-size:13px;color:#777}
-input{font-size:16px;min-height:48px;padding:0 14px;border:1px solid #111;border-radius:0;text-align:center}
-button{font-size:14px;font-weight:600;min-height:48px;border:0;background:#111;color:#fff;cursor:pointer}
-small{min-height:1.4em;font-size:12px;color:#777}
+html.lock #gate{display:block}
+html.lock header nav,html.lock footer,html.lock main{display:none}
+#gate form{position:fixed;left:var(--m);bottom:22px;width:min(320px,calc(100% - var(--m)*2))}
+#gate h2{font-size:14px}
+#gate .f{display:flex;border-bottom:1px solid #111;margin-top:28px}
+#gate input{flex:1;min-width:0;border:0;border-radius:0;background:none;font-size:16px;height:44px;outline:0}
+#gate input::placeholder{color:var(--mute)}
+#gate .f:focus-within{box-shadow:0 1px 0 #111}
+#gate button{padding:0 0 0 16px;min-height:44px}
+#gate small{display:block;min-height:1.5em;font-size:13px;margin-top:6px}
+@media(max-width:760px){
+.logo{grid-column:1/3;font-size:19px}
+nav{grid-column:3/7;display:flex;justify-content:flex-end;gap:16px}
+nav a,#lang button{padding:6px 0;margin:-6px 0}
+main{padding:128px 0 96px}
+.lead{grid-column:1/-1;font-size:19px}
+.list{margin-top:72px}
+ul{width:100%}
+.r{font-size:16px;padding:12px 0}
+.bt .r{grid-template-columns:2fr 1fr}.bt .e{display:none}.bt .r span:nth-child(2){text-align:right}
+.st .r{grid-template-columns:1fr 1.2fr}
+.d{position:static;width:auto;padding:4px 0 24px;font-size:15px}
+.d p+.lk{margin-top:16px}
+.lk a{padding:6px 0}
+.facts{grid-column:1/-1;margin-top:56px}
+footer{display:flex;justify-content:space-between;font-size:12px}footer>div{display:flex;gap:18px}
+#lang{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<script>{let ok=false;try{ok=sessionStorage.getItem("hbh-open")==="1"}catch(e){}if(!ok)document.documentElement.classList.add("lock")}</script>
+<script>{const c=document.documentElement.classList;c.add("js");let ok=false;try{ok=sessionStorage.getItem("hbh-open")==="1"}catch(e){}if(!ok)c.add("lock")}</script>
 </head>
 <body>
+<header>
+  <a class="logo" href="#brands" aria-label="HOUSE BY HOUSE">HOUSE BY<br>HOUSE</a>
+  <nav aria-label="Menu"><a href="#brands">Brands</a><a href="#stores">Stores</a><a href="#company">Company</a></nav>
+</header>
 <div id="gate"><form id="gform">
-  <div class="w">HOUSE BY HOUSE</div>
-  <p>Coming soon</p>
-  <input id="gpw" type="password" autocomplete="off" placeholder="Password" aria-label="비밀번호">
-  <button type="submit">Enter</button>
+  <h2>하우스바이하우스</h2><p>Coming soon</p>
+  <div class="f"><input id="gpw" type="password" autocomplete="off" placeholder="Password" aria-label="비밀번호"><button type="submit">Enter</button></div>
   <small id="gmsg" role="status"></small>
 </form></div>
-<main><h1>HOUSE BY HOUSE</h1></main>
-<script>{
-const H="49734816";
-const h=s=>{let x=0x811c9dc5;for(const c of new TextEncoder().encode(s)){x^=c;x=Math.imul(x,0x01000193)>>>0}return x.toString(16)};
+<main>
+<section class="v on" id="v-brands">
+  <div class="g"><h1 class="lead" data-i="hero">하우스바이하우스는 패션과 카페 브랜드를 운영합니다.</h1></div>
+  <div class="list bt"><ul><li><button type="button" class="r"><span class="n">milloarchive</span><span data-i="b1t">남성복</span><span class="e">milloarchive.com</span></button><div class="d"><p data-i="b1">2020년 서울에서 시작한 남성복 디자이너 브랜드입니다. 일상성과 실용성에 트렌드를 더해 일상복의 대안을 제시하며, 다양한 카테고리로 확장하고 있습니다.</p><p class="lk"><a href="https://milloarchive.com" target="_blank" rel="noopener">milloarchive.com</a><a href="https://milloarchive.store" target="_blank" rel="noopener">milloarchive.store</a><a href="https://www.instagram.com/milloarchive/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n">MILLO WOMEN</span><span data-i="b2t">여성복</span><span class="e">millowomen.com</span></button><div class="d"><p data-i="b2">구조적인 실루엣의 완성도 높은 의복을 감각적인 무드로 재해석해 매 시즌 새로운 관점으로 소개합니다.</p><p class="lk"><a href="https://www.millowomen.com" target="_blank" rel="noopener">millowomen.com</a><a href="https://www.instagram.com/millowomen/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n">aetoa</span><span data-i="b3t">여성복</span><span class="e">aetoa.com</span></button><div class="d"><p data-i="b3">‘an equal time of arrival’, 동일한 도착 시간을 뜻하는 이름처럼 시간이 흘러도 변함없이 입을 수 있는 일상복을 제안합니다.</p><p class="lk"><a href="https://www.aetoa.com" target="_blank" rel="noopener">aetoa.com</a><a href="https://www.instagram.com/aetoa.co/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n">posttext</span><span data-i="b4t">카페</span><span class="e">posttextseoul.com</span></button><div class="d"><p data-i="b4">‘쓰고, 붙인다’는 뜻의 카페입니다. 일상 어디서든 쉽게 찾고 편하게 머무를 수 있는 공간을 만듭니다.</p><p class="lk"><a href="https://posttextseoul.com" target="_blank" rel="noopener">posttextseoul.com</a><a href="https://www.instagram.com/posttext.seoul/" target="_blank" rel="noopener">Instagram</a></p></div></li></ul></div>
+</section>
+<section class="v" id="v-stores"><div class="list top st"><ul><li><button type="button" class="r"><span class="n" data-i="s1">성수 플래그십 스토어</span><span data-i="a1">서울 성동구 연무장11길 15, 1층</span><span class="e"></span></button><div class="d"><p>milloarchive<br>MILLO WOMEN</p><p class="lk"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%97%B0%EB%AC%B4%EC%9E%A511%EA%B8%B8%2015" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_house/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n" data-i="s2">수원 스타필드 스토어</span><span data-i="a2">경기 수원시 스타필드 수원</span><span class="e"></span></button><div class="d"><p class="lk"><a href="https://map.naver.com/p/search/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EC%88%98%EC%9B%90" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_suwon/" target="_blank" rel="noopener">Instagram</a></p></div></li><li><button type="button" class="r"><span class="n" data-i="s3">하우스바이하우스 안국</span><span data-i="a3">서울 종로구 윤보선길 48</span><span class="e"></span></button><div class="d"><p>1F milloarchive<br>2F MILLO WOMEN<br>3F aetoa<br>4F posttext</p><p class="lk"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A4%EB%B3%B4%EC%84%A0%EA%B8%B8%2048" target="_blank" rel="noopener" data-i="map">지도</a><a href="https://www.instagram.com/milloarchive_chapter/" target="_blank" rel="noopener">Instagram</a></p></div></li></ul></div></section>
+<section class="v" id="v-company"><div class="g">
+  <div class="lead"><p data-i="c1">로컬 도메스틱 브랜드에서 오랜 기간 쌓아온 경험과 노하우를 바탕으로 2020년 milloarchive와 MILLO WOMEN을 시작했습니다.</p><p data-i="c2">새로운 우먼 브랜드 aetoa로 영역을 넓혔고, 카페 브랜드 posttext와 함께 일상 속에 스며드는 F&amp;B로 걸음을 이어 갑니다.</p></div>
+  <dl class="facts">
+    <div><dt data-i="f1">회사명</dt><dd data-i="v1">(주)하우스바이하우스<br>HOUSEBYHOUSE CO.,LTD</dd></div>
+    <div><dt data-i="f2">대표</dt><dd data-i="v2">박준재</dd></div>
+    <div><dt data-i="f3">브랜드 시작</dt><dd data-i="v3">2020년</dd></div>
+    <div><dt data-i="f4">사업 분야</dt><dd data-i="v4">패션 브랜드 기획·운영, 직영 매장, 국내외 도매, 카페</dd></div>
+    <div><dt data-i="f5">사업자등록번호</dt><dd>610-88-02803</dd></div>
+    <div><dt data-i="f6">본사</dt><dd data-i="v6">04725 서울 성동구 동호로 88</dd></div>
+    <div><dt data-i="f7">일본 법인</dt><dd data-i="v7">HOUSE BY HOUSE JAPAN<br>도쿄도 시부야구 진난 1-12-14 시부야 미야타 빌딩</dd></div>
+  </dl>
+</div></section>
+</main>
+<footer><span data-i="cn">(주)하우스바이하우스</span><div><a href="https://recruit.milloarchive.com" target="_blank" rel="noopener">Recruit</a><span id="lang" role="group" aria-label="Language"><button type="button" data-l="ko">KR</button><button type="button" data-l="ja">JP</button><button type="button" data-l="zh">CN</button><button type="button" data-l="en">EN</button></span></div></footer>
+<script>
+{
+// 각 항목: [일본어, 중국어, 영어]. 한국어는 위 본문을 그대로 사용합니다.
+const T={
+hero:["HOUSE BY HOUSEは、ファッションとカフェのブランドを展開しています。","HOUSE BY HOUSE 经营时装与咖啡品牌。","HOUSE BY HOUSE runs fashion and cafe brands."],
+c1:["韓国のドメスティックブランドで長年培った経験とノウハウをもとに、2020年にmilloarchiveとMILLO WOMENを始めました。","凭借在韩国本土品牌多年积累的经验，我们于2020年创立了 milloarchive 与 MILLO WOMEN。","We started milloarchive and MILLO WOMEN in 2020, building on years of experience at Korean domestic brands."],
+c2:["新しいウィメンズブランドaetoaへと領域を広げ、カフェブランドposttextとともに、日常に寄り添うF&Bへ歩みを進めています。","随后拓展至全新女装品牌 aetoa，并以咖啡品牌 posttext 迈入贴近日常的餐饮领域。","We have since added the womenswear label aetoa and, with our cafe posttext, moved into food and drink for everyday life."],
+f1:["会社名","公司名称","Company"],v1:["HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD"],
+f2:["代表","代表","CEO"],v2:["朴俊宰（Park Jun Jae）","朴俊宰（Park Jun Jae）","Park Jun Jae"],
+f3:["ブランド開始","品牌创立","Brands since"],v3:["2020年","2020年","2020"],
+f4:["事業内容","业务领域","Business"],v4:["ファッションブランドの企画・運営、直営店、国内外の卸売、カフェ","时装品牌企划与运营、直营门店、国内外批发、咖啡馆","Fashion brands, own stores, domestic and international wholesale, cafe"],
+f5:["事業者登録番号（韓国）","营业执照号（韩国）","Business registration no."],
+f6:["本社","总部","Head office"],v6:["ソウル市城東区東湖路88（04725）","首尔市城东区东湖路88号（04725）","88 Dongho-ro, Seongdong-gu, Seoul 04725, Korea"],
+f7:["日本法人","日本法人","Japan"],v7:["株式会社ハウスバイハウスＪＡＰＡＮ<br>東京都渋谷区神南1-12-14 渋谷宮田ビル","HOUSE BY HOUSE JAPAN<br>东京都涩谷区神南1-12-14 涩谷宫田大厦","HOUSE BY HOUSE JAPAN<br>Shibuya Miyata Bldg., 1-12-14 Jinnan, Shibuya-ku, Tokyo"],
+b1t:["メンズウェア","男装","Menswear"],b1:["2020年にソウルで始まったメンズデザイナーブランド。日常性と実用性にトレンドを加え、日常着の新しい選択肢を提案しながら、カテゴリーを広げています。","2020年始于首尔的男装设计师品牌。在日常与实用之上融入潮流，为日常着装提供另一种选择，并不断拓展品类。","A menswear designer brand founded in Seoul in 2020. It adds a sense of trend to practical everyday clothes and keeps expanding into new categories."],
+b2t:["ウィメンズウェア","女装","Womenswear"],b2:["構築的なシルエットの完成度の高い服を感覚的なムードで再解釈し、毎シーズン新しい視点で紹介します。","以感性的氛围重新诠释结构感廓形的高完成度服装，每季带来新的视角。","Well-made clothes with structured silhouettes, reinterpreted each season from a new point of view."],
+b3t:["ウィメンズウェア","女装","Womenswear"],b3:["「an equal time of arrival」、同じ到着時間を意味する名前のとおり、時が経っても変わらず着られる日常着を提案します。","名称取自“an equal time of arrival”，意为相同的抵达时间。aetoa 提供历经时间依然可穿的日常服装。","Named after “an equal time of arrival,” aetoa makes everyday clothes that can be worn unchanged as time passes."],
+b4t:["カフェ","咖啡馆","Cafe"],b4:["「書いて、貼る」という意味のカフェ。日常のどこでも気軽に見つけ、心地よく過ごせる空間をつくります。","意为“写下，贴上”的咖啡馆。我们打造日常中随处可寻、让人自在停留的空间。","A cafe whose name means “write it, then post it.” A place that is easy to find and easy to stay in."],
+s1:["聖水フラッグシップストア","圣水旗舰店","Seongsu Flagship Store"],a1:["ソウル市城東区練武場11キル15 1階","首尔市城东区练武场11街15号 1层","1F, 15 Yeonmujang 11-gil, Seongdong-gu, Seoul"],
+s2:["スターフィールド水原店","水原 Starfield 店","Starfield Suwon Store"],a2:["京畿道水原市 スターフィールド水原","京畿道水原市 Starfield 水原","Starfield Suwon, Suwon, Gyeonggi-do"],
+s3:["HOUSE BY HOUSE 安国","HOUSE BY HOUSE 安国","HOUSE BY HOUSE Anguk"],a3:["ソウル市鍾路区尹潽善キル48","首尔市钟路区尹潽善路48号","48 Yunboseon-gil, Jongno-gu, Seoul"],
+map:["地図","地图","Map"],
+r1:["一人で働く会社ではなく、共に働き、共に成長する会社をつくっています。","我们希望打造的不是独自工作的公司，而是一起工作、共同成长的公司。","We are building a company where people work together and grow together."],r2:["募集中の求人（韓国語）","招聘信息（韩语）","Open positions (Korean)"],
+ft:["HOUSEBYHOUSE CO.,LTD, 代表 朴俊宰, 事業者登録番号 610-88-02803","HOUSEBYHOUSE CO.,LTD, 代表 朴俊宰, 营业执照号 610-88-02803","HOUSEBYHOUSE CO.,LTD, CEO Park Jun Jae, Business registration no. 610-88-02803"]
+};
+T.cn=["HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD","HOUSEBYHOUSE CO.,LTD"];
+const $=(s,r=document)=>[...r.querySelectorAll(s)],LS=["ja","zh","en"],els=$("[data-i]");
+els.forEach(e=>e._ko=e.innerHTML);
+const set=l=>{if(l!=="ko"&&!LS.includes(l))l="ko";document.documentElement.lang=l;
+ els.forEach(e=>e.innerHTML=l==="ko"?e._ko:T[e.dataset.i][LS.indexOf(l)]);
+ $("#lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l))};
+$("#lang button").forEach(b=>b.onclick=()=>{set(b.dataset.l);try{localStorage.setItem("hbh-lang",b.dataset.l)}catch(_){}});
+const q=new URLSearchParams(location.search).get("lang");
+let l=({jp:"ja",cn:"zh",kr:"ko"})[q]||q;
+if(!l)try{l=localStorage.getItem("hbh-lang")}catch(_){}
+set(l||"ko");
+const view=()=>{let k=location.hash.slice(1);if(!["brands","stores","company"].includes(k))k="brands";
+ $(".v").forEach(v=>v.classList.toggle("on",v.id==="v-"+k));
+ $("nav a").forEach(a=>a.hash==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0)};
+addEventListener("hashchange",view);view();
+$("ul").forEach(u=>{const li=$("li",u),pick=x=>li.forEach(i=>{i.classList.toggle("on",i===x);$(".r",i)[0].setAttribute("aria-expanded",i===x)});
+ li.forEach(i=>{const b=$(".r",i)[0];b.onclick=()=>pick(i);b.onpointerenter=e=>{if(e.pointerType==="mouse"&&innerWidth>760)pick(i)}});pick(li[0])});
+const H="49734816",h=s=>{let x=0x811c9dc5;for(const c of new TextEncoder().encode(s)){x^=c;x=Math.imul(x,0x01000193)>>>0}return x.toString(16)};
 document.getElementById("gform").addEventListener("submit",e=>{e.preventDefault();
   if(h(document.getElementById("gpw").value)===H){try{sessionStorage.setItem("hbh-open","1")}catch(_){}document.documentElement.classList.remove("lock")}
-  else document.getElementById("gmsg").textContent="Wrong password";});
-}</script>
+  else document.getElementById("gmsg").textContent="비밀번호가 맞지 않습니다";});
+}
+</script>
 </body>
 </html>
