@@ -108,7 +108,7 @@ footer.open #info{grid-template-rows:1fr;visibility:visible}
 #qf{border-top:1px solid #111;margin-top:32px;padding-top:26px;max-width:640px}
 #qf h2,.cb h2{font-size:15px;font-weight:600}#qf h2{margin-bottom:26px}
 .fd{border:0;margin:0 0 22px;min-width:0}
-.fd>label,.fd legend{display:block;font-weight:600;margin-bottom:8px}.fd label i{font-style:normal;font-weight:400;color:var(--mute);margin-left:6px}
+.bs{display:flex;flex-wrap:wrap;column-gap:32px}.fd>label,.fd>b,.fd legend{display:block;font-weight:600;margin-bottom:8px}.fd label i{font-style:normal;font-weight:400;color:var(--mute);margin-left:6px}
 .ag{margin:4px 0 24px}.ag label{display:inline-flex;gap:9px;align-items:flex-start;cursor:pointer;min-height:28px}.ag input{appearance:none;-webkit-appearance:none;flex:none;width:18px;height:18px;margin-top:1.5px;border:1px solid #8b8b8b;border-radius:0;background:#fff;cursor:pointer}.ag input:checked{border-color:#111;background:#111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 9.2l3.3 3.3L14 5.8' fill='none' stroke='white' stroke-width='1.6'/%3E%3C/svg%3E") 50%/18px no-repeat}
 .ag details{margin:4px 0 0 27px;font-size:13px;line-height:1.7;color:#666}.ag summary{display:inline-block;cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:4px;padding:4px 0}.ag summary::-webkit-details-marker{display:none}.ag details p{margin-top:6px}
 .fd input:not([type=radio]),.fd textarea{display:block;width:100%;font:inherit;font-size:16px;color:#111;background:#f4f4f4;border:1px solid #f4f4f4;border-radius:0;padding:12px 14px;outline:0;resize:vertical;-webkit-appearance:none}
@@ -243,7 +243,7 @@ footer{font-size:12px}
   <div class="cf"><div class="lead"><p data-i="t0">브랜드 협업, 제휴, 도매 그리고 기타 관련된 모든 문의는 아래 양식으로 남겨주시면 감사하겠습니다.<br>담당자 확인 후 빠른 시일 내에 연락드리겠습니다.</p></div>
   <form id="qf"><h2 data-i="q0">문의하기</h2>
     <fieldset class="fd"><legend data-i="q1">분류</legend><div class="pk"><label><input type="radio" name="kind" value="브랜드 협업" checked><span data-i="k1">브랜드 협업</span></label><label><input type="radio" name="kind" value="제휴"><span data-i="k2">제휴</span></label><label><input type="radio" name="kind" value="도매"><span data-i="k3">도매</span></label><label><input type="radio" name="kind" value="거래"><span data-i="k5">거래</span></label><label><input type="radio" name="kind" value="기타"><span data-i="k4">기타</span></label></div></fieldset>
-    <fieldset class="fd"><legend data-i="q2">브랜드</legend><div class="pk"><label><input type="radio" name="brand" value="HOUSE BY HOUSE" checked><span>HOUSE BY HOUSE</span></label><label><input type="radio" name="brand" value="milloarchive"><span>milloarchive</span></label><label><input type="radio" name="brand" value="MILLO WOMEN"><span>MILLO WOMEN</span></label><label><input type="radio" name="brand" value="aetoa"><span>aetoa</span></label><label><input type="radio" name="brand" value="posttext"><span>posttext</span></label></div></fieldset>
+    <div class="bs" role="radiogroup"><div class="fd" role="group" aria-labelledby="g-co"><b id="g-co" data-i="q2c">기업</b><div class="pk"><label><input type="radio" name="brand" value="HOUSE BY HOUSE" checked><span>HOUSE BY HOUSE</span></label></div></div><div class="fd" role="group" aria-labelledby="g-br"><b id="g-br" data-i="q2">브랜드</b><div class="pk"><label><input type="radio" name="brand" value="milloarchive"><span>milloarchive</span></label><label><input type="radio" name="brand" value="MILLO WOMEN"><span>MILLO WOMEN</span></label><label><input type="radio" name="brand" value="aetoa"><span>aetoa</span></label><label><input type="radio" name="brand" value="posttext"><span>posttext</span></label></div></div></div>
     <div class="fd"><label for="q-title"><span data-i="q3">제목</span></label><div class="tt"><b data-i="pre">[문의]</b><input id="q-title" name="title" type="text" required maxlength="100"></div></div>
     <div class="fd"><label for="q-body" data-i="q4">내용</label><textarea id="q-body" name="body" rows="6" required maxlength="1500"></textarea></div>
     <div class="f2"><div class="fd"><label for="q-company"><span data-i="q5">회사명</span><i data-i="opt">선택</i></label><input id="q-company" name="company" type="text" autocomplete="organization" maxlength="120"></div><div class="fd"><label for="q-name"><span data-i="q6">이름</span></label><input id="q-name" name="name" type="text" required autocomplete="name" maxlength="120"></div></div>
@@ -312,6 +312,7 @@ n2v:["〒04725 ソウル市城東区東湖路88<br>地下1階 B02号、地上1�
 q0:["お問い合わせフォーム", "在线咨询", "Send an inquiry"],
 q1:["分類", "类别", "Type"],
 q2:["ブランド", "品牌", "Brand"],
+q2c:["企業", "企业", "Corporate"],
 q3:["件名", "标题", "Subject"],
 q4:["内容", "内容", "Message"],
 q5:["会社名", "公司名称", "Company"],
