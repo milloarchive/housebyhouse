@@ -346,14 +346,20 @@ let l=({jp:"ja",cn:"zh",kr:"ko"})[q]||q;
 if(!l)try{l=localStorage.getItem("hbh-lang")}catch(_){}
 set(l||"ko");
 const root=document.documentElement;
-const view=()=>{let [k,b]=location.hash.slice(1).split("/");if(!["brands","stores","company","contact"].includes(k))k="home";
+// 주소창에는 도메인만 남김. 현재 화면은 방문 기록에 저장해 뒤로 가기·새로고침이 되고, 예전 #주소로 들어와도 열림
+let R="";
+const sync=()=>{R=location.hash.slice(1)||(history.state&&history.state.v)||"";history.replaceState({v:R},"",location.pathname)};
+const view=()=>{let [k,b]=R.split("/");if(!["brands","stores","company","contact"].includes(k))k="home";
  root.classList.toggle("home",k==="home");
  $(".v").forEach(v=>v.classList.toggle("on",v.id==="v-"+k));
  $("nav a").forEach(a=>a.hash==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  const li=b&&document.getElementById("b-"+b);if(li)$(".r",li)[0].click();scrollTo(0,0)};
 $(".list ul").forEach(u=>{const li=$("li",u),pick=x=>li.forEach(i=>{i.classList.toggle("on",i===x);$(".r",i)[0].setAttribute("aria-expanded",i===x)});
  li.forEach(i=>{const b=$(".r",i)[0];b.onclick=()=>pick(i);b.onpointerenter=e=>{if(e.pointerType==="mouse"&&innerWidth>760)pick(i)}});pick(li[0])});
-addEventListener("hashchange",view);view();
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');
+ if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();const v=a.getAttribute("href").slice(1);if(v!==R){R=v;history.pushState({v},"",location.pathname)}view()});
+addEventListener("popstate",()=>{sync();view()});sync();view();
 // 사진 넘기기 (매장·회사)
 $(".cr").forEach(c=>{const tr=$(".ct",c)[0],pg=[...tr.children],l=$(".cl",c)[0],n=$(".ci",c)[0],p=$(".cp",c)[0],x=$(".cx",c)[0];
  const at=()=>tr.clientWidth?Math.round(tr.scrollLeft/tr.clientWidth):0,up=()=>{const i=at();n.textContent=`${i+1} / ${pg.length}`;l.textContent=pg[i].dataset.t||"";p.disabled=i===0;x.disabled=i===pg.length-1};
