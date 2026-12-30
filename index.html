@@ -375,7 +375,7 @@ $(".cr").forEach(c=>{const tr=$(".ct",c)[0],pg=[...tr.children],l=$(".cl",c)[0],
  new MutationObserver(ph).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});ph();
  b.addEventListener("click",()=>t.setCustomValidity(t.value&&t.value.replace(/\D/g,"").length<(L()==="ko"&&!t.value.startsWith("+")?8:7)?M[L()][4]:""));
  // 접수 서버에 연결되지 않으면 내용을 채운 메일 창을 엶
- const TO={"HOUSE BY HOUSE":"head@housebyhouse.company",milloarchive:"head@milloarchive.com","MILLO WOMEN":"head@milloarchive.com",aetoa:"head@aetoa.com",posttext:"head@posttextseoul.com"};
+ const TO={"HOUSE BY HOUSE":"head@housebyhouse.company",milloarchive:"head@milloarchive.com","MILLO WOMEN":"head@millowomen.com",aetoa:"head@aetoa.com",posttext:"head@posttextseoul.com"};
  const mail=()=>{const d=Object.fromEntries(new FormData(f));location.href=`mailto:${TO[d.brand]}?subject=${encodeURIComponent(`[문의] ${d.title} (${d.brand} · ${d.kind})`)}&body=${encodeURIComponent([`분류: ${d.kind}`,`브랜드: ${d.brand}`,...(d.company?[`회사명: ${d.company}`]:[]),`이름: ${d.name}`,`이메일: ${d.email}`,`연락처: ${d.tel}`,"",d.body].join("\r\n"))}`};
  f.onsubmit=async e=>{e.preventDefault();if(b.disabled)return;b.disabled=true;say(0);
   try{const r=await fetch(URL_,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...Object.fromEntries(new FormData(f)),agree:f.agree.checked,lang:L()}),signal:AbortSignal.timeout(25000)});
