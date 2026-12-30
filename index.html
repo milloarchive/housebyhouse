@@ -355,7 +355,7 @@ $(".cr").forEach(c=>{const tr=$(".ct",c)[0],pg=[...tr.children],l=$(".cl",c)[0],
  const go=d=>tr.scrollTo({left:(at()+d)*tr.clientWidth,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
  p.onclick=()=>go(-1);x.onclick=()=>go(1);tr.addEventListener("scroll",up,{passive:true});up()});
 // 문의 양식: 내용을 채운 메일 창을 엶
-{const TO={"milloarchive":"head@milloarchive.com","aetoa":"head@aetoa.com","posttext":"head@posttextseoul.com"},f=document.getElementById("qf");
+{const TO={"milloarchive":"head@milloarchive.com","aetoa":"head@aetoa.com","posttext":"head@posttextseoul.com","하우스바이하우스":"head@housebyhouse.company"},f=document.getElementById("qf");
  // MILLO WOMEN은 head@millowomen.com 수신이 확인되면 TO에 추가
  f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),v=k=>(d[k]||"").trim();
   const b=[`분류: ${d.kind}`,`브랜드: ${d.brand}`,v("company")&&`회사명: ${v("company")}`,`이름: ${v("name")}`,`이메일: ${v("email")}`,v("tel")&&`연락처: ${v("tel")}`,"",v("body")].filter((s,i)=>s!==""||i>5).join("\r\n");
